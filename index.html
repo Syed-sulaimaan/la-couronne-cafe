@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Couronne — Patisserie &amp; Café | Cunningham Road, Bangalore</title>
+  <meta name="description"
+    content="La Couronne Patisserie &amp; Café — authentic Italian coffee, handcrafted pastries, and signature desserts. Book your table on Cunningham Road, Bangalore." />
+
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon (inline SVG as data URI) -->
+  <link rel="icon" type="image/png" href="assets/images/Gemini_Generated_Image_ukx3ifukx3ifukx3 1.png" />
+</head>
+
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-brand">
+        <img src="assets/images/Gemini_Generated_Image_ukx3ifukx3ifukx3 1.png" alt="La Couronne Logo"
+          class="logo-img" />
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">La Couronne</span>
+          <span class="nav-brand-tagline">Patisserie &amp; Café</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" onclick="closeNav()">Home</a></li>
+        <li><a href="#about" onclick="closeNav()">About</a></li>
+        <li><a href="#menu" onclick="closeNav()">Menu</a></li>
+        <li><a href="#signatures" onclick="closeNav()">Specials</a></li>
+        <li><a href="#reviews" onclick="closeNav()">Reviews</a></li>
+        <li><a href="#contact" onclick="closeNav()">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <div class="nav-delivery-links">
+          <a href="https://www.swiggy.com/restaurants/1063246/dineout" target="_blank" rel="noopener"
+            class="swiggy-link">
+            <i class="fas fa-motorcycle"></i> Swiggy
+          </a>
+          <a href="https://www.zomato.com/bangalore/la-couronne-patisserie-and-cafe-cunningham-road-bangalore"
+            target="_blank" rel="noopener" class="zomato-link">
+            <i class="fas fa-utensils"></i> Zomato
+          </a>
+        </div>
+        <a href="tel:+918431750295" class="btn btn-primary nav-cta">
+          <i class="fas fa-phone"></i> Book a Table
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1920&q=80" alt="La Couronne Café ambiance"
+        loading="eager" />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i> Rated 4.8 — 606+ Google Reviews
+      </div>
+      <h1>Where Every Bite Tells<br>an <em>Italian</em> Story</h1>
+      <p class="hero-description">
+        Handcrafted patisserie, artisan coffee &amp; signature desserts — served with warmth on Cunningham Road,
+        Bangalore.
+      </p>
+      <div class="hero-buttons">
+        <a href="tel:+918431750295" class="btn btn-primary" id="reservationBtn">
+          <i class="fas fa-phone"></i> Make a Reservation
+        </a>
+        <a href="#menu" class="btn btn-secondary">
+          <i class="fas fa-book-open"></i> Explore the Menu
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal-left">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=800&q=80"
+              alt="Inside La Couronne Café" loading="lazy" />
+          </div>
+          <div class="about-accent"></div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title">A Little Slice of<br>Italy in Bangalore</h2>
+          <p>
+            Nestled on the charming Cunningham Road, <strong>La Couronne Patisserie &amp; Café</strong> brings the
+            warmth of
+            Italian café culture to the heart of the city. Every pastry is baked with passion, every cup of coffee is
+            crafted to perfection.
+          </p>
+          <p>
+            From our signature Tiramisu to our aromatic Spanish Latte, we create moments worth savouring — in a cozy,
+            inviting space where you're always welcome.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-star"></i></div>
+              <div class="stat-info">
+                <h4>4.8 ★</h4>
+                <span>Google Rating</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-comments"></i></div>
+              <div class="stat-info">
+                <h4>606+</h4>
+                <span>Happy Reviews</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-mug-hot"></i></div>
+              <div class="stat-info">
+                <h4>20+</h4>
+                <span>Beverages</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-cake-candles"></i></div>
+              <div class="stat-info">
+                <h4>Fresh</h4>
+                <span>Baked Daily</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="menu-header reveal">
+        <span class="section-label">Our Menu</span>
+        <h2 class="section-title">Crafted with Love</h2>
+        <p class="section-subtitle">
+          From classic espressos to indulgent patisserie — every sip and every bite is an experience.
+        </p>
+        <span class="menu-gst-note">
+          <i class="fas fa-info-circle"></i> Prices are inclusive of GST | Packing charges extra
+        </span>
+      </div>
+
+      <!-- ── Main Category Toggle ── -->
+      <div class="menu-category-toggle reveal">
+        <button class="category-btn active" data-category="bevande">
+          <i class="fas fa-mug-hot"></i>
+          <span>Le Bevande</span>
+          <small>Beverages</small>
+        </button>
+        <button class="category-btn" data-category="delizie">
+          <i class="fas fa-utensils"></i>
+          <span>Le Delizie</span>
+          <small>Food &amp; Desserts</small>
+        </button>
+      </div>
+
+      <!-- ═══════════════════════════════════════ -->
+      <!--        LE BEVANDE (Beverages)           -->
+      <!-- ═══════════════════════════════════════ -->
+      <div class="menu-category active" id="cat-bevande">
+
+        <div class="menu-tabs" role="tablist">
+          <button class="menu-tab active" data-tab="classic-hot" role="tab">Classic Hot</button>
+          <button class="menu-tab" data-tab="signature-hot" role="tab">Signature Hot</button>
+          <button class="menu-tab" data-tab="signature-cold" role="tab">Signature Cold</button>
+          <button class="menu-tab" data-tab="frappe" role="tab">Frappe</button>
+          <button class="menu-tab" data-tab="non-coffee" role="tab">Non-Coffee Frappe</button>
+          <button class="menu-tab" data-tab="matcha" role="tab">Matcha</button>
+          <button class="menu-tab" data-tab="mocktails" role="tab">Mocktails</button>
+          <button class="menu-tab" data-tab="signature-tea" role="tab">Tea</button>
+          <button class="menu-tab" data-tab="smoothies" role="tab">Smoothies</button>
+        </div>
+
+        <!-- Classic Hot -->
+        <div class="menu-panel active" id="classic-hot" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Espresso</span></div>
+              <span class="menu-item-price">₹200</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Americano</span></div>
+              <span class="menu-item-price">₹220</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Cappuccino</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹250</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Latte</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹260</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Flat White</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹280</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature Hot -->
+        <div class="menu-panel" id="signature-hot" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">White Rose Mocha</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹280</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Spanish Latte</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹280</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Cinnamon Latte</span>
+                <div class="menu-item-tags">
+                  <span class="tag-dairy">🥛 Dairy</span>
+                  <span class="tag-nuts">🥜 Nuts &amp; Seeds</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹280</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Hot Chocolate</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹280</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature Cold -->
+        <div class="menu-panel" id="signature-cold" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Cold Americano</span></div>
+              <span class="menu-item-price">₹250</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Cold Latte</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹270</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Guava Fizz</span></div>
+              <span class="menu-item-price">₹300</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Tropic Heat Brew</span></div>
+              <span class="menu-item-price">₹300</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frappe -->
+        <div class="menu-panel" id="frappe" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Classic Frappe</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Hazelnut Frappe</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Mocha Frappe</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Non-Coffee Frappe -->
+        <div class="menu-panel" id="non-coffee" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Chocolate Frappe</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Strawberry Frappe</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Mango Frappe</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Salted Caramel Frappe</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Matcha -->
+        <div class="menu-panel" id="matcha" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Matcha Cappuccino (Hot)</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹300</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Matcha Latte (Cold)</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Mango Matcha</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Strawberry Matcha</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mocktails -->
+        <div class="menu-panel" id="mocktails" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Strawberry Spark Mocktail</span></div>
+              <span class="menu-item-price">₹280</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Floral Passion Punch</span></div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Blue Pea Magic Cooler</span></div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Ruby Rose Elixir</span></div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Tropical Paradise</span></div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature Tea -->
+        <div class="menu-panel" id="signature-tea" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Green Tea</span></div>
+              <span class="menu-item-price">₹200</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Lemon Tea</span></div>
+              <span class="menu-item-price">₹200</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Black Tea</span></div>
+              <span class="menu-item-price">₹200</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Blue Pea Tea</span></div>
+              <span class="menu-item-price">₹240</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Hibiscus Tea</span></div>
+              <span class="menu-item-price">₹240</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info"><span class="menu-item-name">Chamomile Tea</span></div>
+              <span class="menu-item-price">₹240</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Smoothies -->
+        <div class="menu-panel" id="smoothies" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Beetroot Smoothie Granola</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                  <span class="tag-nuts">🥜 Nuts &amp; Seeds</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Chocolate Smoothie Granola</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                  <span class="tag-nuts">🥜 Nuts &amp; Seeds</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Turmeric Piña Colada Granola</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                  <span class="tag-nuts">🥜 Nuts &amp; Seeds</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /cat-bevande -->
+
+      <!-- ═══════════════════════════════════════ -->
+      <!--        LE DELIZIE (Food & Desserts)     -->
+      <!-- ═══════════════════════════════════════ -->
+      <div class="menu-category" id="cat-delizie">
+
+        <div class="menu-tabs" role="tablist">
+          <button class="menu-tab active" data-tab="sandwich-burger" role="tab">Sandwich &amp; Burger</button>
+          <button class="menu-tab" data-tab="pizza" role="tab">Pizza</button>
+          <button class="menu-tab" data-tab="macarons-cookies" role="tab">Macarons &amp; Cookies</button>
+          <button class="menu-tab" data-tab="salads-combos" role="tab">Salads &amp; Combos</button>
+          <button class="menu-tab" data-tab="french-desserts" role="tab">French Desserts</button>
+          <button class="menu-tab" data-tab="desserts-cheesecakes" role="tab">Desserts &amp; Cheesecakes</button>
+          <button class="menu-tab" data-tab="custom-cakes" role="tab">Custom Cakes</button>
+        </div>
+
+        <!-- Sandwich & Burger -->
+        <div class="menu-panel active" id="sandwich-burger" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Korean Cheese Buns</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹250</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Veg Burger</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹300</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Croissant Sandwich</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Multi Grain Beetroot Bagel</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pizza -->
+        <div class="menu-panel" id="pizza" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Margherita Pizza</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹300</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Italian Classic Veg Pizza</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Macarons & Cookies -->
+        <div class="menu-panel" id="macarons-cookies" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Macarons — Lavender &amp; Salted Caramel</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹100</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Macarons — Coffee Ganache with Nutella</span>
+                <div class="menu-item-tags">
+                  <span class="tag-dairy">🥛 Dairy</span>
+                  <span class="tag-nuts">🥜 Nuts &amp; Seeds</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹100</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Lemon Crinkle Cookies</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹220</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Brookies Jar</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹250</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Salads & Combos -->
+        <div class="menu-panel" id="salads-combos" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Healthy Buddha Bowl</span>
+                <div class="menu-item-tags"><span class="tag-veg">🟢 Veg</span></div>
+              </div>
+              <span class="menu-item-price">₹380</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Croissant Sandwich &amp; Cappuccino Combo</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹400</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Classic French Desserts -->
+        <div class="menu-panel" id="french-desserts" role="tabpanel">
+          <div class="menu-section-note">
+            <i class="fas fa-calendar-alt"></i> Available only on Weekends
+          </div>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Madeleine</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹200</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Éclairs</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹250</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Paris Brest</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹250</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts & Cheesecakes -->
+        <div class="menu-panel" id="desserts-cheesecakes" role="tabpanel">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Banana Chocochip Muffin</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹180</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Milk Chocolate Brownie</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹200</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Hazelnut Nutella Brownie</span>
+                <div class="menu-item-tags">
+                  <span class="tag-dairy">🥛 Dairy</span>
+                  <span class="tag-nuts">🥜 Nuts &amp; Seeds</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹200</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Classic Tres Leches Tub</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹320</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Tiramisu Tub</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Chocolate Tres Leches Tub</span>
+                <div class="menu-item-tags">
+                  <span class="tag-veg">🟢 Veg</span>
+                  <span class="tag-dairy">🥛 Dairy</span>
+                </div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">New York Salted Caramel Cheesecake</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹300</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <span class="menu-item-name">Burnt Basque with Chocolate Ganache</span>
+                <div class="menu-item-tags"><span class="tag-dairy">🥛 Dairy</span></div>
+              </div>
+              <span class="menu-item-price">₹350</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Cakes -->
+        <div class="menu-panel" id="custom-cakes" role="tabpanel">
+          <div class="custom-cake-card">
+            <div class="custom-cake-icon"><i class="fas fa-birthday-cake"></i></div>
+            <h3>Custom Cakes</h3>
+            <p>Made to your taste &amp; design. Crafted with love by our pastry chef for your special occasions.</p>
+            <span class="custom-cake-note"><i class="fas fa-clock"></i> Order 2 days in advance</span>
+            <a href="tel:+919876543210" class="btn btn-primary" style="margin-top: 20px;">
+              <i class="fas fa-phone"></i> Order Now
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /cat-delizie -->
+    </div>
+  </section>
+
+  <!-- ============ SIGNATURE PICKS ============ -->
+  <section class="signatures" id="signatures">
+    <div class="container">
+      <div class="signatures-header reveal">
+        <span class="section-label">Chef's Selection</span>
+        <h2 class="section-title">Our Signature Picks</h2>
+        <p class="section-subtitle">
+          The dishes and drinks our guests fall in love with — again and again.
+        </p>
+      </div>
+
+      <div class="signatures-scroll">
+        <div class="signature-card reveal">
+          <div class="signature-card-image">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80" alt="Tiramisu"
+              loading="lazy" />
+          </div>
+          <div class="signature-card-body">
+            <h3>Classic Tiramisu</h3>
+            <p>Our most-loved dessert — layers of mascarpone cream, espresso-soaked ladyfingers, and rich cocoa dusting.
+            </p>
+            <span class="signature-card-price">Must Try ★</span>
+          </div>
+        </div>
+
+        <div class="signature-card reveal">
+          <div class="signature-card-image">
+            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=80" alt="Spanish Latte"
+              loading="lazy" />
+          </div>
+          <div class="signature-card-body">
+            <h3>Spanish Latte</h3>
+            <p>Sweetened condensed milk meets bold espresso — a velvety, indulgent experience in every sip.</p>
+            <span class="signature-card-price">₹280</span>
+          </div>
+        </div>
+
+        <div class="signature-card reveal">
+          <div class="signature-card-image">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&q=80" alt="White Rose Mocha"
+              loading="lazy" />
+          </div>
+          <div class="signature-card-body">
+            <h3>White Rose Mocha</h3>
+            <p>Delicate white chocolate, a hint of rose, and our signature espresso — beautifully aromatic.</p>
+            <span class="signature-card-price">₹280</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="reviews">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <div class="reviews-badge">
+          <span class="stars">★★★★★</span>
+          <span class="rating-text">4.8</span>
+          <span class="review-count">· 606+ Google Reviews</span>
+        </div>
+        <span class="section-label">What People Say</span>
+        <h2 class="section-title">Loved by Our Guests</h2>
+        <p class="section-subtitle">
+          Real words from real people who've experienced the La Couronne warmth.
+        </p>
+      </div>
+
+      <div class="testimonial-carousel reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <blockquote>
+                The tiramisu here is absolutely divine — easily the best in Bangalore! The ambiance makes you feel like
+                you've been teleported to a little Italian café. Will keep coming back!
+              </blockquote>
+              <div class="testimonial-author">
+                Priya M. <span>· Google Review</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <blockquote>
+                Cozy vibes, amazing coffee, and the friendliest staff. The Spanish Latte is to die for, and the pastries
+                are always fresh. This is my happy place in the city!
+              </blockquote>
+              <div class="testimonial-author">
+                Arjun K. <span>· Google Review</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <blockquote>
+                Fresh, authentic, and incredible value for money. Whether it's their hot chocolate on a rainy day or a
+                frappe in summer — La Couronne never disappoints.
+              </blockquote>
+              <div class="testimonial-author">
+                Sneha R. <span>· Google Review</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <blockquote>
+                A hidden gem on Cunningham Road! The pastries are baked to perfection, and the staff makes you feel
+                right at home. The aesthetic interiors are a bonus for photo lovers.
+              </blockquote>
+              <div class="testimonial-author">
+                Rahul S. <span>· Google Review</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevBtn" aria-label="Previous review">
+            <i class="fas fa-arrow-left"></i>
+          </button>
+          <button class="carousel-btn" id="nextBtn" aria-label="Next review">
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ORDER ONLINE ============ -->
+  <section class="order-online" id="order">
+    <div class="container">
+      <div class="order-content reveal">
+        <h2>Craving La Couronne?</h2>
+        <p>Skip the wait — order your favourites straight to your doorstep.</p>
+        <div class="order-buttons">
+          <a href="https://www.swiggy.com/restaurants/1063246/dineout" target="_blank" rel="noopener"
+            class="order-btn swiggy">
+            <i class="fas fa-motorcycle"></i> Order on Swiggy
+          </a>
+          <a href="https://www.zomato.com/bangalore/la-couronne-patisserie-and-cafe-cunningham-road-bangalore"
+            target="_blank" rel="noopener" class="order-btn zomato">
+            <i class="fas fa-utensils"></i> Order on Zomato
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-brand">
+            <img src="assets/images/Gemini_Generated_Image_ukx3ifukx3ifukx3 1.png" alt="La Couronne Logo"
+              class="logo-img" />
+            <div class="nav-brand-text">
+              <span class="nav-brand-name">La Couronne</span>
+              <span class="nav-brand-tagline">Patisserie &amp; Café</span>
+            </div>
+          </a>
+          <p>
+            Where Italian charm meets Bangalore warmth. Handcrafted pastries, artisan coffee, and moments worth
+            savouring.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Google"><i class="fab fa-google"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#order">Order Online</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours &amp; Contact</h4>
+          <ul>
+            <li><i class="fas fa-clock"></i> Mon–Sun: 10 AM – 10 PM</li>
+            <li><a href="tel:+918431750295"><i class="fas fa-phone"></i> 084317 50295</a></li>
+            <li><a href="mailto:hello@lacouronne.in"><i class="fas fa-envelope"></i> hello@lacouronne.in</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Find Us</h4>
+          <p style="font-size: 0.9rem; color: rgba(255,255,255,0.6); margin-bottom: 12px;">
+            <i class="fas fa-map-marker-alt" style="color: var(--caramel); margin-right: 6px;"></i>
+            Ward No 78, Kareem Towers,<br>Cunningham Road, Bangalore
+          </p>
+          <div class="footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.787129150652!2d77.59647009999999!3d12.985462799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae17f9ce523109%3A0x2ab4a3c25ab41548!2sLa%20Couronne%20Patisserie%20and%20Cafe%2C%20Cunningham%20Road!5e0!3m2!1sen!2sin!4v1771407458852!5m2!1sen!2sin"
+              style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="La Couronne Café location on Google Maps">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © 2026 La Couronne Patisserie &amp; Café. All rights reserved.
+          Crafted with <i class="fas fa-heart" style="color: var(--terracotta);"></i> by
+          <a href="#">Your Studio</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
